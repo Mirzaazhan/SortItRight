@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dev-dist/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Internal spec document (kept out of the repo)
+*.pdf

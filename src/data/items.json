@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "contentStatus": "DRAFT: 'why' texts, hints and all BM translations are drafts written for the game spec, not quotes from the SHE material. SHE must review before launch (spec section 8, Q4). Broken glass and windshield glass are held back until SHE confirms where they go (Q1).",
+  "bins": [
+    { "id": "green", "color": "#3FA34D", "label": { "en": "General", "ms": "Am" }, "icon": null, "placeholderIcon": "🗑️" },
+    { "id": "blue", "color": "#1F6FD1", "label": { "en": "Paper", "ms": "Kertas" }, "icon": null, "placeholderIcon": "📰" },
+    { "id": "orange", "color": "#F08A1C", "label": { "en": "Plastic & Aluminium", "ms": "Plastik & Aluminium" }, "icon": null, "placeholderIcon": "🥤" },
+    { "id": "brown", "color": "#8B5A2B", "label": { "en": "Glass", "ms": "Kaca" }, "icon": null, "placeholderIcon": "🫙" },
+    { "id": "black", "color": "#262626", "label": { "en": "Scheduled Waste", "ms": "Buangan Terjadual" }, "icon": null, "placeholderIcon": "☣️" }
+  ],
+  "items": [
+    {
+      "id": "tissue_paper", "bin": "green", "swCode": null, "isTrick": true, "levels": [1, 2],
+      "sprite": null, "placeholder": "🧻",
+      "name": { "en": "Tissue paper", "ms": "Kertas tisu" },
+      "why": { "en": "Used tissue is dirty and its fibres are too short to recycle.", "ms": "Tisu terpakai kotor dan seratnya terlalu pendek untuk dikitar semula." },
+      "hint": { "en": "It's paper, but it's not clean paper.", "ms": "Ia kertas, tetapi bukan kertas yang bersih." }
+    },
+    {
+      "id": "glossy_paper", "bin": "green", "swCode": null, "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "📔",
+      "name": { "en": "Glossy paper", "ms": "Kertas berkilat" },
+      "why": { "en": "The shiny coating stops it being recycled with normal paper.", "ms": "Salutan berkilat menghalangnya dikitar semula bersama kertas biasa." },
+      "hint": { "en": "Feel the shiny coating. Is it plain paper?", "ms": "Rasa salutan berkilatnya. Adakah ia kertas biasa?" }
+    },
+    {
+      "id": "food_container", "bin": "green", "swCode": null, "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "🍱",
+      "name": { "en": "Food container", "ms": "Bekas makanan" },
+      "why": { "en": "Food residue contaminates recycling, so it goes to general.", "ms": "Sisa makanan mencemarkan bahan kitar semula, jadi ia masuk ke tong am." },
+      "hint": { "en": "It still has food on it. Recycling must be clean.", "ms": "Masih ada sisa makanan. Bahan kitar semula mesti bersih." }
+    },
+    {
+      "id": "ball_pen", "bin": "green", "swCode": null, "isTrick": false, "levels": [1],
+      "sprite": null, "placeholder": "🖊️",
+      "name": { "en": "Ball pen", "ms": "Pen mata bulat" },
+      "why": { "en": "Mixed materials cannot be recycled.", "ms": "Bahan bercampur tidak boleh dikitar semula." },
+      "hint": { "en": "Plastic, metal and ink all in one. Mixed things can't be recycled.", "ms": "Plastik, logam dan dakwat dalam satu. Barang bercampur tidak boleh dikitar semula." }
+    },
+    {
+      "id": "food_packaging", "bin": "green", "swCode": null, "isTrick": false, "levels": [1, 2],
+      "sprite": null, "placeholder": "🍟",
+      "name": { "en": "Food packaging", "ms": "Pembungkus makanan" },
+      "why": { "en": "Dirty, mixed packaging goes to general.", "ms": "Pembungkus yang kotor dan bercampur masuk ke tong am." },
+      "hint": { "en": "It's dirty and made of mixed layers.", "ms": "Ia kotor dan diperbuat daripada lapisan bercampur." }
+    },
+    {
+      "id": "mug", "bin": "green", "swCode": null, "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "☕",
+      "name": { "en": "Mug (ceramic or glass)", "ms": "Mug (seramik atau kaca)" },
+      "why": { "en": "Ceramic and drinking glass are not bottle glass.", "ms": "Seramik dan gelas minuman bukan kaca botol." },
+      "hint": { "en": "Only glass bottles and jars go to Glass. Is this a bottle or jar?", "ms": "Hanya botol dan balang kaca masuk ke tong Kaca. Adakah ini botol atau balang?" }
+    },
+    {
+      "id": "plate", "bin": "green", "swCode": null, "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "🍽️",
+      "name": { "en": "Plate (ceramic or glass)", "ms": "Pinggan (seramik atau kaca)" },
+      "why": { "en": "Ceramic and tableware glass are not bottle glass.", "ms": "Seramik dan kaca pinggan mangkuk bukan kaca botol." },
+      "hint": { "en": "Tableware is not a glass bottle or jar.", "ms": "Pinggan mangkuk bukan botol atau balang kaca." }
+    },
+    {
+      "id": "plastic_bag", "bin": "green", "swCode": null, "isTrick": false, "levels": [2],
+      "sprite": null, "placeholder": "🛍️",
+      "name": { "en": "Plastic bag", "ms": "Beg plastik" },
+      "why": { "en": "Plastic bags go to general under our rules.", "ms": "Mengikut peraturan kita, beg plastik masuk ke tong am." },
+      "hint": { "en": "Our rules treat plastic bags differently from plastic bottles.", "ms": "Peraturan kita mengasingkan beg plastik daripada botol plastik." }
+    },
+    {
+      "id": "cigarette_box", "bin": "green", "swCode": null, "isTrick": false, "levels": [2],
+      "sprite": null, "placeholder": "🚬",
+      "name": { "en": "Cigarette box", "ms": "Kotak rokok" },
+      "why": { "en": "Mixed paper and foil, not recyclable.", "ms": "Campuran kertas dan kerajang, tidak boleh dikitar semula." },
+      "hint": { "en": "Look inside: paper and foil stuck together.", "ms": "Lihat di dalam: kertas dan kerajang melekat bersama." }
+    },
+    {
+      "id": "paper_cup", "bin": "green", "swCode": null, "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "🥤",
+      "name": { "en": "Paper cup", "ms": "Cawan kertas" },
+      "why": { "en": "It has a plastic lining inside.", "ms": "Ada lapisan plastik di dalamnya." },
+      "hint": { "en": "Look inside the cup.", "ms": "Lihat bahagian dalam cawan." }
+    },
+    {
+      "id": "carbon_paper", "bin": "green", "swCode": null, "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "🧾",
+      "name": { "en": "Carbon paper", "ms": "Kertas karbon" },
+      "why": { "en": "The carbon coating stops recycling.", "ms": "Salutan karbon menghalang kitar semula." },
+      "hint": { "en": "It's coated, so it's not clean paper.", "ms": "Ia bersalut, jadi bukan kertas bersih." }
+    },
+    {
+      "id": "newspaper", "bin": "blue", "swCode": null, "isTrick": false, "levels": [1],
+      "sprite": null, "placeholder": "📰",
+      "name": { "en": "Newspaper", "ms": "Surat khabar" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "It's clean, dry paper.", "ms": "Ia kertas yang bersih dan kering." }
+    },
+    {
+      "id": "cardboard", "bin": "blue", "swCode": null, "isTrick": false, "levels": [1, 2],
+      "sprite": null, "placeholder": "📦",
+      "name": { "en": "Cardboard", "ms": "Kotak kadbod" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "Cardboard is clean, thick paper.", "ms": "Kadbod ialah kertas tebal yang bersih." }
+    },
+    {
+      "id": "manila_card", "bin": "blue", "swCode": null, "isTrick": false, "levels": [2],
+      "sprite": null, "placeholder": "📇",
+      "name": { "en": "Manila card", "ms": "Kad manila" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "It's clean, plain card.", "ms": "Ia kad biasa yang bersih." }
+    },
+    {
+      "id": "paper_note", "bin": "blue", "swCode": null, "isTrick": false, "levels": [2],
+      "sprite": null, "placeholder": "🗒️",
+      "name": { "en": "Paper note", "ms": "Nota kertas" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "It's clean, dry paper.", "ms": "Ia kertas yang bersih dan kering." }
+    },
+    {
+      "id": "a4_paper", "bin": "blue", "swCode": null, "isTrick": false, "levels": [1],
+      "sprite": null, "placeholder": "📄",
+      "name": { "en": "A4 or A3 paper", "ms": "Kertas A4 atau A3" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "It's clean office paper.", "ms": "Ia kertas pejabat yang bersih." }
+    },
+    {
+      "id": "comic", "bin": "blue", "swCode": null, "isTrick": false, "levels": [1],
+      "sprite": null, "placeholder": "📕",
+      "name": { "en": "Comic", "ms": "Komik" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "Comics are printed on clean paper.", "ms": "Komik dicetak pada kertas yang bersih." }
+    },
+    {
+      "id": "catalogue", "bin": "blue", "swCode": null, "isTrick": false, "levels": [2],
+      "sprite": null, "placeholder": "📒",
+      "name": { "en": "Catalogue", "ms": "Katalog" },
+      "why": { "en": "Clean paper, so it can be recycled.", "ms": "Kertas bersih, jadi boleh dikitar semula." },
+      "hint": { "en": "Catalogues count as clean paper.", "ms": "Katalog dikira sebagai kertas bersih." }
+    },
+    {
+      "id": "aluminium_can", "bin": "orange", "swCode": null, "isTrick": false, "levels": [1, 3],
+      "sprite": null, "placeholder": "🥫",
+      "name": { "en": "Aluminium can", "ms": "Tin aluminium" },
+      "why": { "en": "Aluminium cans are recyclable metal.", "ms": "Tin aluminium ialah logam yang boleh dikitar semula." },
+      "hint": { "en": "Plastic and aluminium share one bin.", "ms": "Plastik dan aluminium berkongsi satu tong." }
+    },
+    {
+      "id": "plastic_bottle", "bin": "orange", "swCode": null, "isTrick": false, "levels": [1, 2],
+      "sprite": null, "placeholder": "🧴",
+      "name": { "en": "Plastic drinking bottle", "ms": "Botol minuman plastik" },
+      "why": { "en": "Plastic drinking bottles are recyclable.", "ms": "Botol minuman plastik boleh dikitar semula." },
+      "hint": { "en": "It's thin, light plastic, not glass.", "ms": "Ia plastik nipis dan ringan, bukan kaca." }
+    },
+    {
+      "id": "glass_bottle", "bin": "brown", "swCode": null, "isTrick": false, "levels": [1, 3],
+      "sprite": null, "placeholder": "🍾",
+      "name": { "en": "Glass drinking or juice bottle", "ms": "Botol minuman atau jus kaca" },
+      "why": { "en": "Recyclable glass bottle.", "ms": "Botol kaca yang boleh dikitar semula." },
+      "hint": { "en": "It's heavy glass. Glass bottles have their own bin.", "ms": "Ia kaca yang berat. Botol kaca ada tong sendiri." }
+    },
+    {
+      "id": "jam_jar", "bin": "brown", "swCode": null, "isTrick": false, "levels": [1],
+      "sprite": null, "placeholder": "🍯",
+      "name": { "en": "Food or jam jar (glass)", "ms": "Balang makanan atau jem" },
+      "why": { "en": "Recyclable glass container.", "ms": "Bekas kaca yang boleh dikitar semula." },
+      "hint": { "en": "Glass jars go with glass bottles.", "ms": "Balang kaca masuk bersama botol kaca." }
+    },
+    {
+      "id": "sauce_bottle", "bin": "brown", "swCode": null, "isTrick": false, "levels": [2],
+      "sprite": null, "placeholder": "🍶",
+      "name": { "en": "Sauce or ketchup bottle (glass)", "ms": "Botol sos atau kicap" },
+      "why": { "en": "Recyclable glass bottle.", "ms": "Botol kaca yang boleh dikitar semula." },
+      "hint": { "en": "It's a glass bottle, just with sauce inside.", "ms": "Ia botol kaca, cuma berisi sos." }
+    },
+    {
+      "id": "vitamin_jar", "bin": "brown", "swCode": null, "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "💊",
+      "name": { "en": "Vitamin or cosmetic jar (glass)", "ms": "Bekas vitamin atau kosmetik kaca" },
+      "why": { "en": "Recyclable glass container.", "ms": "Bekas kaca yang boleh dikitar semula." },
+      "hint": { "en": "It's a glass jar, like a jam jar.", "ms": "Ia balang kaca, sama seperti balang jem." }
+    },
+    {
+      "id": "printer_toner", "bin": "black", "swCode": "SW 418", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "🖨️",
+      "name": { "en": "Printer toner", "ms": "Toner pencetak" },
+      "why": { "en": "Contains chemicals, must be handled as scheduled waste.", "ms": "Mengandungi bahan kimia, mesti dikendalikan sebagai buangan terjadual." },
+      "hint": { "en": "It holds chemical powder. Think safety first.", "ms": "Ia mengandungi serbuk kimia. Utamakan keselamatan." }
+    },
+    {
+      "id": "printer_cartridge", "bin": "black", "swCode": "SW 418", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "💧",
+      "name": { "en": "Printer cartridge", "ms": "Kartrij pencetak" },
+      "why": { "en": "Contains ink chemicals.", "ms": "Mengandungi bahan kimia dakwat." },
+      "hint": { "en": "Ink is a chemical. Chemicals need special handling.", "ms": "Dakwat ialah bahan kimia. Bahan kimia perlu dikendalikan khas." }
+    },
+    {
+      "id": "whiteboard_marker", "bin": "black", "swCode": "SW 417", "isTrick": true, "levels": [2, 3],
+      "sprite": null, "placeholder": "🖍️",
+      "name": { "en": "Whiteboard marker", "ms": "Pen penanda papan putih" },
+      "why": { "en": "Contains solvent ink, not general waste.", "ms": "Mengandungi dakwat pelarut, bukan sisa am." },
+      "hint": { "en": "It's not just a pen: the ink has solvent in it.", "ms": "Ia bukan pen biasa: dakwatnya mengandungi pelarut." }
+    },
+    {
+      "id": "paint_marker", "bin": "black", "swCode": "SW 417", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "🎨",
+      "name": { "en": "Paint marker", "ms": "Pen penanda cat" },
+      "why": { "en": "Contains paint and solvent.", "ms": "Mengandungi cat dan pelarut." },
+      "hint": { "en": "Paint and solvent are chemicals.", "ms": "Cat dan pelarut ialah bahan kimia." }
+    },
+    {
+      "id": "rubber_stamp", "bin": "black", "swCode": "SW 417", "isTrick": true, "levels": [2],
+      "sprite": null, "placeholder": "🔖",
+      "name": { "en": "Rubber stamp", "ms": "Cop getah" },
+      "why": { "en": "Ink-soaked, treated as scheduled waste.", "ms": "Dipenuhi dakwat, dikendalikan sebagai buangan terjadual." },
+      "hint": { "en": "The rubber is soaked with ink.", "ms": "Getahnya dipenuhi dakwat." }
+    },
+    {
+      "id": "aa_battery", "bin": "black", "swCode": "SW 103", "isTrick": false, "levels": [1, 3],
+      "sprite": null, "placeholder": "🔋",
+      "name": { "en": "AA or AAA battery", "ms": "Bateri AA atau AAA" },
+      "why": { "en": "Batteries contain hazardous metals.", "ms": "Bateri mengandungi logam berbahaya." },
+      "hint": { "en": "Batteries are never general or recycling waste.", "ms": "Bateri bukan sisa am atau bahan kitar semula." }
+    },
+    {
+      "id": "li_ion_battery", "bin": "black", "swCode": "SW 103", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "📱",
+      "name": { "en": "Lithium-ion battery", "ms": "Bateri litium-ion" },
+      "why": { "en": "Fire risk and hazardous metals.", "ms": "Berisiko kebakaran dan mengandungi logam berbahaya." },
+      "hint": { "en": "This one can even catch fire. Handle with care.", "ms": "Bateri ini boleh terbakar. Kendalikan dengan berhati-hati." }
+    },
+    {
+      "id": "battery_9v", "bin": "black", "swCode": "SW 103", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "⚡",
+      "name": { "en": "9V battery", "ms": "Bateri 9V" },
+      "why": { "en": "Batteries contain hazardous metals.", "ms": "Bateri mengandungi logam berbahaya." },
+      "hint": { "en": "Batteries are never general or recycling waste.", "ms": "Bateri bukan sisa am atau bahan kitar semula." }
+    },
+    {
+      "id": "aerosol_can", "bin": "black", "swCode": "SW 409", "isTrick": true, "levels": [3],
+      "sprite": null, "placeholder": "💨",
+      "name": { "en": "Aerosol can", "ms": "Tin aerosol" },
+      "why": { "en": "Pressurised and chemical; not the Orange bin even though it is metal.", "ms": "Bertekanan dan mengandungi bahan kimia; bukan tong Oren walaupun ia logam." },
+      "hint": { "en": "It's metal, but it's pressurised and held chemicals.", "ms": "Ia logam, tetapi bertekanan dan pernah berisi bahan kimia." }
+    },
+    {
+      "id": "air_freshener_can", "bin": "black", "swCode": "SW 409", "isTrick": true, "levels": [3],
+      "sprite": null, "placeholder": "🌸",
+      "name": { "en": "Air freshener can", "ms": "Tin penyegar udara" },
+      "why": { "en": "Pressurised and chemical.", "ms": "Bertekanan dan mengandungi bahan kimia." },
+      "hint": { "en": "It's a spray can, not a drink can.", "ms": "Ia tin semburan, bukan tin minuman." }
+    },
+    {
+      "id": "chemical_container", "bin": "black", "swCode": "SW 409", "isTrick": true, "levels": [3],
+      "sprite": null, "placeholder": "🧪",
+      "name": { "en": "Chemical container", "ms": "Bekas bahan kimia" },
+      "why": { "en": "Chemical residue; never the Orange bin.", "ms": "Ada sisa bahan kimia; jangan sekali-kali masuk tong Oren." },
+      "hint": { "en": "Even empty, it still has chemical residue.", "ms": "Walaupun kosong, masih ada sisa bahan kimia." }
+    },
+    {
+      "id": "contaminated_glove", "bin": "black", "swCode": "SW 410", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "🧤",
+      "name": { "en": "Contaminated glove", "ms": "Sarung tangan tercemar" },
+      "why": { "en": "Contaminated with chemicals or oil.", "ms": "Tercemar dengan bahan kimia atau minyak." },
+      "hint": { "en": "It has touched chemicals or oil.", "ms": "Ia telah terkena bahan kimia atau minyak." }
+    },
+    {
+      "id": "cotton_rag", "bin": "black", "swCode": "SW 410", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "🧽",
+      "name": { "en": "Cotton rag (contaminated)", "ms": "Kain buruk kapas tercemar" },
+      "why": { "en": "Contaminated with chemicals or oil.", "ms": "Tercemar dengan bahan kimia atau minyak." },
+      "hint": { "en": "It was used to wipe up chemicals or oil.", "ms": "Ia digunakan untuk mengelap bahan kimia atau minyak." }
+    },
+    {
+      "id": "oil_filter", "bin": "black", "swCode": "SW 410", "isTrick": false, "levels": [3],
+      "sprite": null, "placeholder": "🛢️",
+      "name": { "en": "Oil filter", "ms": "Penapis minyak" },
+      "why": { "en": "Contains used oil.", "ms": "Mengandungi minyak terpakai." },
+      "hint": { "en": "Used oil is hazardous.", "ms": "Minyak terpakai adalah berbahaya." }
+    }
+  ]
+}

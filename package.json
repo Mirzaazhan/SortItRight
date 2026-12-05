@@ -1,0 +1,30 @@
+{
+  "name": "sort-it-right",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "validate": "tsx scripts/validate-items.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "npm run validate && tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "qr": "tsx scripts/make-qr.ts",
+    "icons": "tsx scripts/make-icons.ts",
+    "sql": "tsx scripts/make-sql.ts"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/qrcode": "^1.5.6",
+    "qrcode": "^1.5.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
